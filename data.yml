@@ -1,4 +1,4 @@
-date: '2026-11-20T16:48:23.338732+00:00'
+date: '2026-11-27T17:56:22.027715+00:00'
 user:
   name: anishathalye
   followers: 4688
@@ -7,11 +7,11 @@ user:
   gists: 3
 repositories:
   dotbot:
-    stars: 8041
+    stars: 8038
     forks: 322
     watching: 57
   git-remote-dropbox:
-    stars: 3136
+    stars: 3135
     forks: 154
     watching: 62
   periscope:
@@ -23,7 +23,7 @@ repositories:
     forks: 56
     watching: 42
   seashells:
-    stars: 730
+    stars: 731
     forks: 21
     watching: 8
   seashells-server:
@@ -63,11 +63,11 @@ repositories:
     forks: 52
     watching: 3
   cleanlab/cleanlab:
-    stars: 11754
+    stars: 11763
     forks: 945
     watching: 85
   porcupine:
-    stars: 1278
+    stars: 1280
     forks: 71
     watching: 23
   synox:
@@ -75,11 +75,11 @@ repositories:
     forks: 0
     watching: 1
   gemini:
-    stars: 1286
-    forks: 323
+    stars: 1287
+    forks: 322
     watching: 19
   auriga:
-    stars: 408
+    stars: 409
     forks: 38
     watching: 8
   ipr:
@@ -107,9 +107,9 @@ repositories:
     forks: 6
     watching: 4
   missing-semester/missing-semester:
-    stars: 6220
-    forks: 1523
-    watching: 45
+    stars: 6234
+    forks: 1526
+    watching: 46
   missing-semester/videos:
     stars: 358
     forks: 35
@@ -119,16 +119,16 @@ repositories:
     forks: 14
     watching: 5
   dcai-course/dcai-lab:
-    stars: 489
+    stars: 490
     forks: 163
     watching: 13
   bijection/sistine:
-    stars: 3430
+    stars: 3432
     forks: 199
     watching: 73
   dotfiles:
     stars: 757
-    forks: 264
+    forks: 263
     watching: 15
   dotfiles-local:
     stars: 83
@@ -143,11 +143,11 @@ repositories:
     forks: 4
     watching: 3
   Handshake-AI-Research/gandalf-the-grader:
-    stars: 62
-    forks: 14
+    stars: 63
+    forks: 15
     watching: 0
   Handshake-AI-Research/bankertoolbench:
-    stars: 53
+    stars: 54
     forks: 6
     watching: 0
   hubot-group:
@@ -196,7 +196,7 @@ repositories:
     watching: 1
   dotfiles_template:
     stars: 207
-    forks: 208
+    forks: 209
     watching: 5
   robust-ml/robust-ml.github.io:
     stars: 52
@@ -227,7 +227,7 @@ repositories:
     forks: 28
     watching: 6
   cleanlab/cleanvision:
-    stars: 1213
+    stars: 1214
     forks: 87
     watching: 16
   hacker-tools/hacker-tools.github.io:
