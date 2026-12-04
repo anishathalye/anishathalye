@@ -1,13 +1,13 @@
-date: '2026-11-27T17:56:22.027715+00:00'
+date: '2026-12-04T16:42:41.854904+00:00'
 user:
   name: anishathalye
-  followers: 4688
+  followers: 4689
   following: 279
   repos: 74
   gists: 3
 repositories:
   dotbot:
-    stars: 8038
+    stars: 8041
     forks: 322
     watching: 57
   git-remote-dropbox:
@@ -19,7 +19,7 @@ repositories:
     forks: 17
     watching: 5
   lumen:
-    stars: 2423
+    stars: 2422
     forks: 56
     watching: 42
   seashells:
@@ -55,7 +55,7 @@ repositories:
     forks: 34
     watching: 9
   ribosome:
-    stars: 161
+    stars: 160
     forks: 11
     watching: 4
   imagenet-simple-labels:
@@ -63,11 +63,11 @@ repositories:
     forks: 52
     watching: 3
   cleanlab/cleanlab:
-    stars: 11763
+    stars: 11768
     forks: 945
     watching: 85
   porcupine:
-    stars: 1280
+    stars: 1283
     forks: 71
     watching: 23
   synox:
@@ -79,7 +79,7 @@ repositories:
     forks: 322
     watching: 19
   auriga:
-    stars: 409
+    stars: 411
     forks: 38
     watching: 8
   ipr:
@@ -107,8 +107,8 @@ repositories:
     forks: 6
     watching: 4
   missing-semester/missing-semester:
-    stars: 6234
-    forks: 1526
+    stars: 6252
+    forks: 1531
     watching: 46
   missing-semester/videos:
     stars: 358
@@ -128,10 +128,10 @@ repositories:
     watching: 73
   dotfiles:
     stars: 757
-    forks: 263
+    forks: 262
     watching: 15
   dotfiles-local:
-    stars: 83
+    stars: 82
     forks: 16
     watching: 2
   proof-html:
@@ -143,7 +143,7 @@ repositories:
     forks: 4
     watching: 3
   Handshake-AI-Research/gandalf-the-grader:
-    stars: 63
+    stars: 65
     forks: 15
     watching: 0
   Handshake-AI-Research/bankertoolbench:
@@ -183,7 +183,7 @@ repositories:
     forks: 0
     watching: 1
   ai-agent-security-lecture:
-    stars: 37
+    stars: 38
     forks: 4
     watching: 0
   assets:
@@ -195,7 +195,7 @@ repositories:
     forks: 4
     watching: 1
   dotfiles_template:
-    stars: 207
+    stars: 208
     forks: 209
     watching: 5
   robust-ml/robust-ml.github.io:
@@ -207,7 +207,7 @@ repositories:
     forks: 7
     watching: 4
   labsix/limited-blackbox-attacks:
-    stars: 182
+    stars: 183
     forks: 43
     watching: 8
   labsix/adversarial-logit-pairing-analysis:
@@ -227,7 +227,7 @@ repositories:
     forks: 28
     watching: 6
   cleanlab/cleanvision:
-    stars: 1214
+    stars: 1215
     forks: 87
     watching: 16
   hacker-tools/hacker-tools.github.io:
