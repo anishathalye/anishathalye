@@ -1,17 +1,17 @@
-date: '2026-12-04T16:42:41.854904+00:00'
+date: '2026-12-12T01:17:04.224314+00:00'
 user:
   name: anishathalye
-  followers: 4689
+  followers: 4695
   following: 279
   repos: 74
   gists: 3
 repositories:
   dotbot:
-    stars: 8041
-    forks: 322
+    stars: 8042
+    forks: 323
     watching: 57
   git-remote-dropbox:
-    stars: 3135
+    stars: 3133
     forks: 154
     watching: 62
   periscope:
@@ -19,7 +19,7 @@ repositories:
     forks: 17
     watching: 5
   lumen:
-    stars: 2422
+    stars: 2421
     forks: 56
     watching: 42
   seashells:
@@ -31,7 +31,7 @@ repositories:
     forks: 9
     watching: 1
   gavel:
-    stars: 493
+    stars: 494
     forks: 269
     watching: 13
   offix:
@@ -43,15 +43,15 @@ repositories:
     forks: 9
     watching: 2
   neural-style:
-    stars: 5545
+    stars: 5542
     forks: 1478
-    watching: 212
+    watching: 211
   obfuscated-gradients:
-    stars: 911
+    stars: 912
     forks: 172
     watching: 45
   neural-hash-collider:
-    stars: 677
+    stars: 675
     forks: 34
     watching: 9
   ribosome:
@@ -63,11 +63,11 @@ repositories:
     forks: 52
     watching: 3
   cleanlab/cleanlab:
-    stars: 11768
-    forks: 945
+    stars: 11778
+    forks: 948
     watching: 85
   porcupine:
-    stars: 1283
+    stars: 1287
     forks: 71
     watching: 23
   synox:
@@ -75,11 +75,11 @@ repositories:
     forks: 0
     watching: 1
   gemini:
-    stars: 1287
+    stars: 1288
     forks: 322
     watching: 19
   auriga:
-    stars: 411
+    stars: 410
     forks: 38
     watching: 8
   ipr:
@@ -107,8 +107,8 @@ repositories:
     forks: 6
     watching: 4
   missing-semester/missing-semester:
-    stars: 6252
-    forks: 1531
+    stars: 6264
+    forks: 1535
     watching: 46
   missing-semester/videos:
     stars: 358
@@ -123,11 +123,11 @@ repositories:
     forks: 163
     watching: 13
   bijection/sistine:
-    stars: 3432
+    stars: 3429
     forks: 199
     watching: 73
   dotfiles:
-    stars: 757
+    stars: 759
     forks: 262
     watching: 15
   dotfiles-local:
@@ -135,19 +135,19 @@ repositories:
     forks: 16
     watching: 2
   proof-html:
-    stars: 138
+    stars: 139
     forks: 45
     watching: 2
   micro-wwvb:
     stars: 27
-    forks: 4
+    forks: 5
     watching: 3
   Handshake-AI-Research/gandalf-the-grader:
-    stars: 65
+    stars: 67
     forks: 15
     watching: 0
   Handshake-AI-Research/bankertoolbench:
-    stars: 54
+    stars: 55
     forks: 6
     watching: 0
   hubot-group:
@@ -163,7 +163,7 @@ repositories:
     forks: 2
     watching: 3
   cleanlab/office-presence-dashboard:
-    stars: 12
+    stars: 13
     forks: 0
     watching: 2
   optimal-trace:
@@ -196,7 +196,7 @@ repositories:
     watching: 1
   dotfiles_template:
     stars: 208
-    forks: 209
+    forks: 212
     watching: 5
   robust-ml/robust-ml.github.io:
     stars: 52
@@ -227,7 +227,7 @@ repositories:
     forks: 28
     watching: 6
   cleanlab/cleanvision:
-    stars: 1215
+    stars: 1216
     forks: 87
     watching: 16
   hacker-tools/hacker-tools.github.io:
